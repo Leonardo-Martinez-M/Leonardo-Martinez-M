@@ -1,107 +1,100 @@
-<div align="center">
+<img src="assets/banner.jpg" width="100%" alt="Leonardo Martínez Manzano, Backend Software Engineer">
 
-<img src="assets/banner.svg" width="100%" alt="Leonardo Martínez M. - Backend Software Engineer">
+Puebla, México &nbsp;·&nbsp; [Carrnotaurus](https://carrnotaurus.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/leonardo-martinez-manzano-6a2864371/) &nbsp;·&nbsp; [Email](mailto:leonardo.1aa@gmail.com)
+
+<details open>
+<summary><b>English</b></summary>
+
+I build backends with **NestJS, TypeScript and Prisma**, and I know enough frontend to carry a product from the data model to the screen. I set conventions early, so the project is still easy to change a year later.
+
+### Work
+
+<table>
+  <tr>
+    <td colspan="2">
+      <a href="https://carrnotaurus.com"><img src="assets/carrnotaurus.jpg" width="100%" alt="Carrnotaurus home page: a dark metal Carnotaurus skeleton in front of the name"></a><br>
+      <b>Carrnotaurus</b><br>
+      Building now: web development, custom software and NFC cards, from Puebla.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://phonexa-app.github.io"><img src="assets/phonexa.jpg" width="100%" alt="Phonexa showing the letter K, Kilo"></a><br>
+      <b>Phonexa</b><br>
+      Learn the 26 words of the aviation alphabet, with audio and timed challenges.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://promocionesperronas.com"><img src="assets/perronas.jpg" width="100%" alt="Promociones Perronas home page with featured deals"></a><br>
+      <b>Promociones Perronas</b><br>
+      Mercado Libre deals with their price and the code to find them.
+    </td>
+  </tr>
+</table>
+
+### How I work
+
+- **Simple architecture.** Readable first, clever never.
+- **Decisions as a team.** We talk it through, and vote when it's close.
+- **AI in the workflow.** Claude, Antigravity, custom skills and MCP servers.
+
+### Stack
+
+<img src="assets/stack.svg" width="100%" alt="NestJS, TypeScript, Node.js, Prisma, PostgreSQL, MySQL, Python, FastAPI, Next.js, React, Tailwind CSS, Figma, Git, GitHub">
+
+</details>
+
+<details>
+<summary><b>Español</b></summary>
+
+Construyo backends con **NestJS, TypeScript y Prisma**, y sé suficiente frontend para llevar un producto del modelo de datos a la pantalla. Defino las convenciones desde el inicio, para que el proyecto siga siendo fácil de cambiar un año después.
+
+### Proyectos
+
+<table>
+  <tr>
+    <td colspan="2">
+      <a href="https://carrnotaurus.com"><img src="assets/carrnotaurus.jpg" width="100%" alt="Portada de Carrnotaurus: el esqueleto metálico oscuro de un Carnotaurus frente al nombre"></a><br>
+      <b>Carrnotaurus</b><br>
+      En construcción: desarrollo web, software a medida y tarjetas NFC, desde Puebla.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://phonexa-app.github.io"><img src="assets/phonexa.jpg" width="100%" alt="Phonexa con la letra K, Kilo"></a><br>
+      <b>Phonexa</b><br>
+      Las 26 palabras del alfabeto aeronáutico, con audio y retos contrarreloj.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://promocionesperronas.com"><img src="assets/perronas.jpg" width="100%" alt="Portada de Promociones Perronas con ofertas destacadas"></a><br>
+      <b>Promociones Perronas</b><br>
+      Ofertas de Mercado Libre con su precio y el código para encontrarlas.
+    </td>
+  </tr>
+</table>
+
+### Cómo trabajo
+
+- **Arquitectura simple.** Primero legible, nunca rebuscada.
+- **Decisiones en equipo.** Se conversan, y se votan cuando hay empate.
+- **IA en el flujo de trabajo.** Claude, Antigravity, skills propias y servidores MCP.
+
+### Tecnologías
+
+<img src="assets/stack.svg" width="100%" alt="NestJS, TypeScript, Node.js, Prisma, PostgreSQL, MySQL, Python, FastAPI, Next.js, React, Tailwind CSS, Figma, Git, GitHub">
+
+</details>
 
 <br>
 
-<img src="assets/ascii-art.png" width="80%" alt="Gustave Dore - The Fallen Angel">
-<br>
-
-*"Me quedé porque temía lo que sería sin ella."*  
-— Fiódor Dostoyevski
+<a href="https://www.git.gp/leonardo-martinez-m"><img src="https://raw.githubusercontent.com/Leonardo-Martinez-M/Leonardo-Martinez-M/output/track.svg" width="100%" alt="My last year of commits drawn as a race track. Click to race it on git.gp"></a>
 
 <br>
 
-Backend Software Engineer | NestJS, TypeScript, Prisma | AI Tools & Frontend | Process Standardization 
-<br>
-*22 years old &middot; Puebla, México &middot; Romantic at heart*
-
-</div>
-
-<p align="center">&mdash;&mdash;&mdash; &nbsp;&dagger;&nbsp; &mdash;&mdash;&mdash;</p>
-
-<h3 align="center">A B O U T &nbsp; M E</h3>
-
 <p align="center">
-I am a software developer focused primarily on backend engineering with NestJS, TypeScript and Prisma.
-My frontend knowledge lets me understand and support the full development cycle.
+  <em>“Me quedé porque temía lo que sería sin ella.”</em><br>
+  Fiódor Dostoyevski
 </p>
 
 <p align="center">
-To optimize my code and my daily work, I integrate AI tools into my workflow:
-Antigravity (IDE and CLI), Claude, custom skills and MCP servers.
-</p>
-
-<p align="center">
-I like to do things right from the start: standardizing processes and defining good practices
-to avoid problems down the road.
-</p>
-
-<p align="center">&mdash;&mdash;&mdash; &nbsp;&dagger;&nbsp; &mdash;&mdash;&mdash;</p>
-
-<h3 align="center">P R I N C I P L E S</h3>
-
-<p align="center">
-<b>Clean architecture</b><br>
-Simple, readable and maintainable designs.
-</p>
-
-<p align="center">
-<b>Standardization</b><br>
-Clear conventions and processes, defined early.
-</p>
-
-<p align="center">
-<b>Teamwork</b><br>
-I value my team, listen to different points of view and make technical decisions together, or by vote when the challenge calls for it.
-</p>
-
-<p align="center">
-<b>Openness to feedback</b><br>
-I learn from those with more experience and help wherever I can to get the project across the finish line.
-</p>
-
-<p align="center">&mdash;&mdash;&mdash; &nbsp;&dagger;&nbsp; &mdash;&mdash;&mdash;</p>
-
-<h3 align="center">C R A F T</h3>
-
-<p align="center">
-<b>Backend</b> <br>&mdash; REST API design, modular architecture with NestJS, data modeling with Prisma and PostgreSQL.<br>
-<b>Documentation</b><br> &mdash; APIs documented with Swagger and Scalar.<br>
-<b>AI-assisted development</b><br> &mdash; Antigravity, Claude, custom skills and MCP servers integrated into daily work.<br>
-<b>Frontend</b><br> &mdash; Next.js, React and Tailwind CSS to support the full cycle.
-</p>
-
-<p align="center">&mdash;&mdash;&mdash; &nbsp;&dagger;&nbsp; &mdash;&mdash;&mdash;</p>
-
-<h3 align="center">T E C H &nbsp; S T A C K</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nestjs,ts,nodejs,prisma,postgres,mysql,py,fastapi&theme=dark" alt="Backend stack" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css,figma&theme=dark" alt="Frontend stack" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark" alt="Tooling" />
-</p>
-
-<p align="center">&mdash;&mdash;&mdash; &nbsp;&dagger;&nbsp; &mdash;&mdash;&mdash;</p>
-
-<h3 align="center">P L A Y L I S T</h3>
-
-<p align="center">
-  <a href="https://open.spotify.com/intl-es/track/5JslD2C8zZdvht6dKc8Pll?si=cd3b1eb8a6164505" target="_blank">
-    <img src="https://img.shields.io/badge/Now_Playing-Sangre_%E2%80%94_C.R.O-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=black&color=1DB954" alt="Sangre by C.R.O" />
-  </a>
-</p>
-
-<p align="center">&mdash;&mdash;&mdash; &nbsp;&dagger;&nbsp; &mdash;&mdash;&mdash;</p>
-
-<h3 align="center">C O N T R I B U T I O N S</h3>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Leonardo-Martinez-M/Leonardo-Martinez-M/output/github-contribution-grid-snake-dark.svg?sanitize=true&raw=true" alt="Contribution snake" />
+  <a href="https://open.spotify.com/track/3rXckjqZbQ1xrb7K5h5yTQ"><img src="assets/spotify.svg" width="300" alt="Antes, C.R.O, on Spotify"></a>
 </p>
